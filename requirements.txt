@@ -1,0 +1,13 @@
+streamlit
+pandas
+python-dotenv
+google-generativeai
+pydantic
+python-multipart
+numpy
+streamlit
+pandas
+python-dotenv
+google-genai
+pydantic
+python-multipart
